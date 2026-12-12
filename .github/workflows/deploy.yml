@@ -105,6 +105,6 @@ jobs:
         uses: peter-evans/repository-dispatch@v3
         with:
           token: ${{ secrets.INFRA_DISPATCH_TOKEN }}
-          repository: Bxota/caddy-vps
+          repository: Bxota/vps-infra
           event-type: deploy
           client-payload: '{"service": "${{ env.SERVICE }}"}'
